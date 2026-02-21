@@ -1,0 +1,62 @@
+
+header {
+    background-color: yellow;
+    background-size: 1000px;
+ }
+ 
+;
+
+    nav {
+    background-color: rgb(72, 26, 26);
+    color: black;
+    font-size: large, bold;
+    text-align: left;
+    padding: 10px;
+     }
+.blogng {
+    color: black
+    }
+
+    .list {
+        list-style-type: none;
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTG7Rh2gl9w5B0ZV25p5OG2ww5PyIa7ce7Rw&s);
+        background-size: 1500px;
+        background-position: center;
+
+        
+    }
+
+body {
+
+    /* font styles CDN */
+    font-family: sans-serif;
+    background-color: rgb(72, 26, 26);
+   .name 
+    font-size: large;
+    color: white;
+}
+
+h1, h2, h3, h4, h5 { 
+    font-family: "Edu SA Hand", cursive;
+    font-weight: <weight>;
+    font-style: normal;
+    font-size: xx-large;
+    color: yellow;
+
+}
+.btn {
+    background-color: red;
+    color: white;
+    font-size: large;
+    
+}
+ 
+.btn:hover {
+    background-color: yellow;
+    color: black;
+}
+
+
+
+
+  
